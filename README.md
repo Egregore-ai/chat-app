@@ -3,9 +3,8 @@
 Clone the repo to your machine and install deps :
 
 ```sh
-git clone https://github.com/user/repo-name
-
-cd ./repo-name
+https://github.com/Egregore-ai/chat-app/
+cd ./chat-app
 
 pnpm install
 ```
